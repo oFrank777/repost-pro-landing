@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Repost PRO Enterprise - SaaS Landing Page
 
-## Getting Started
+Portal oficial y pasarela de pagos para la extensión de limpieza de TikTok nº1 del mercado.
 
-First, run the development server:
+## 🛠️ Tecnologías
+- **Framework:** [Next.js 14](https://nextjs.org/) (App Router)
+- **Estilos:** Vanilla CSS (Modern UI/UX)
+- **Base de Datos:** [Supabase](https://supabase.com/)
+- **Pagos:** [LemonSqueezy](https://lemonsqueezy.com/) (Merchant of Record)
+- **Correos:** [Resend](https://resend.com/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🏗️ Requisitos del Entorno (.env.local)
+
+Para que el sistema de licencias automáticas funcione, debes configurar estas variables en Vercel:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=tu_url_supabase
+SUPABASE_SERVICE_ROLE_KEY=tu_service_role_key
+LEMONSQUEEZY_WEBHOOK_SECRET=tu_secreto_webhook
+RESEND_API_KEY=tu_api_key_resend
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📦 Despliegue en Vercel
+1. Conecta este repositorio a un proyecto de Vercel.
+2. Configura las `Environment Variables` con los valores de arriba.
+3. El webhook de LemonSqueezy debe apuntar a: `https://TU_DOMINIO.vercel.app/api/webhook/lemonsqueezy`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛡️ Seguridad
+- Verificación HMAC de firmas de LemonSqueezy.
+- CORS configurado para aceptar peticiones solo de dominios autorizados.
+- Protección contra inyección de cabeceras.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+© 2026 Repost PRO SaaS Team. Todos los derechos reservados.
