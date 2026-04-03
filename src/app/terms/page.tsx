@@ -41,7 +41,7 @@ export default function TermsPage() {
           <div>
             <h2 className="text-2xl font-bold text-white mb-4">3. Suscripciones y Pagos</h2>
             <p>
-              Las licencias son personales e intransferibles. Los pagos se procesan a través de Stripe de manera segura. Usted puede cancelar su suscripción en cualquier momento desde el portal de facturación en la extensión o nuestra web.
+              Las licencias son personales e intransferibles. Los pagos son procesados de forma segura a través de <b>LemonSqueezy</b>. No almacenamos información de tarjetas de crédito en nuestros servidores. Una vez confirmado el pago, se emitirá una licencia digital intransferible.
             </p>
           </div>
 

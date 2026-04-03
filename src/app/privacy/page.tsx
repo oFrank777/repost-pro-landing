@@ -56,7 +56,7 @@ export default function PrivacyPage() {
           <div>
             <h2 className="text-2xl font-bold text-white mb-6">3. Terceros y Almacenamiento</h2>
             <p className="text-[#94a3b8] leading-relaxed">
-              Sus datos se almacenan de forma segura en <b>Supabase</b> (infraestructura Amazon AWS) con encriptación en tránsito y en reposo. Las transacciones financieras son gestionadas exclusivamente por <b>Stripe</b>; nosotros nunca vemos ni almacenamos los datos de su tarjeta de crédito.
+              Los pagos son procesados de forma segura a través de <b>LemonSqueezy</b>. No almacenamos información de tarjetas de crédito en nuestros servidores. Una vez confirmado el pago, se emitirá una licencia digital intransferible.
             </p>
           </div>
 
